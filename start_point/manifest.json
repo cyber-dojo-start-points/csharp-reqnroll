@@ -1,9 +1,9 @@
 {
-  "image_name": "ghcr.io/cyber-dojo-languages/csharp_reqnroll:a2326f3@sha256:6ec31e333a981d196f941e40ea2cfa3ef40c04f955ec3db5d8569121c5308798",
-  "display_name": "C# 14.0, Reqnroll 3.3.4 (a.k.a. SpecFlow)",
+  "image_name": "ghcr.io/cyber-dojo-languages/csharp_reqnroll:9f95398@sha256:27d290027a5b3565b180c47dc29679669554f09235f75f95c394908f4b7df336",
+  "display_name": "C# 15.0, Reqnroll 3.3.4 (a.k.a. SpecFlow)",
   "language": [
     "C#",
-    "14.0"
+    "15.0"
   ],
   "test_framework": [
     "Reqnroll",
